@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+    <html lang="es">
+        <head>
+            <title>
+				Mi página web Contacto
+			</title>
+            <meta charset="UTF-8">
+        </head>
+        <body>
+            <script>
+                document.body.style.backgroundColor = "lightgreen";
+            </script>
+            <div>
+                <nav>
+                    <a href="index.html">Inicio</a>
+                    <a href="Sobre .html">Sobre mí</a>
+                    <a href="Contacto.html">Contacto</a>
+                </nav>
+            </div>
+            <div>
+                <h2>
+                    
+                </h2>
+            </div>
+            <details>
+                <summary>
+                    En esta parte estan todas las formas de contactarme
+                </summary>
+                <ul>
+                    <li onclick="navigator.clipboard.writeText(this.innerText)" style="cursor:pointer;color:rgb(93, 0, 255);">
+                        Davidarizaleta123@gmail.com
+                    </li>
+                    <!--onclick es al clickar, "navigator.clipboard.writeText(this.innerText)" esto copia el texto,  style="cursor:pointer cambia el cursor para que se vea que se puede clicar, color cambi el color-->
+                    <li>Numero de telefono: +34 644 12 34</li>
+                    <li>Instagram: David_1</li>
+                    <li>Telegram: aDavid123</li>
+                </ul>
+            </details>
+            <hr>
+        </body>
+        <footer>
+            <p>© 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+        </footer>
+    </html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+    <html lang="es">
+        <head>
+            <title>
+				Mi página web Inicio
+			</title>
+            <meta charset="UTF-8">
+        </head>
+        <body>
+            <style>
+            body {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                margin: 0;
+            }
+            .cuadro {
+                background-color: rgb(199, 164, 164);
+                padding: 30px;
+                border-radius: 15px;
+                width: 300px;
+                text-align: center;
+            }
+            </style>
+            <!--body es el cuerpo de la página, display: flex es un sistema para alinear elementos, justify-content: center esto es para que este en horizontal, align-items: center; esto hace que se centre en orizontal, height: 500vh dice la altura, margin: 0; es el que quita el margen por defecto del navegador-->
+            <!-- background-color: white dice el color del cuadrado, padding: 30px deja espacio dentro del cuadrado, border-radius: 50px hace que el borde se redondee y por ultimo text-align: center hace que el texto dentro del cuadrado se quede centrado-->
+            <!--div class=cuadrado hace que el cuadrado se cree cogiendo todo lo seleccionado-->
+            <div class="cuadro">
+                <form onsubmit="registrar(event)">
+                    <label>Nombre:</label><br>
+                    <input type="text" id="nombre" required><br><br>
+                    <label>Contraseña:</label><br>
+                    <input type="password" id="password" required><br><br>
+                    <input type="submit" value="Registrarse">
+                </form>
+                <!--form es crear un formulario, onsubmit="registrar(event) significa que al enviar el formulario se va a ejecutar la función de JavaScript llamada registrar, y que esa función recibirá como parámetro el evento de envío (event)-->
+                <!--label es un texto descriptivo, br es un tipo de intro, el  <input type="text" id="nombre" required> dice como va ha ser el texto que ponemos, id es para que la web sepa que es y required significa que es obligatorio-->
+                <!--value dice que texto pone en el-->
+                <p id="mensaje"></p>
+                <!-- Esto esta para dejar un espacio donde luego aparecera texto-->
+                <script>
+                    function registrar(event) {
+                    event.preventDefault();
+                    const nombre = document.getElementById("nombre").value;
+
+                    ¡Hola ${nombre}! Te has registrado exitosamente
+                    <div>
+                        <h2>Te voy a enseñar mi página web</h2>
+                        <h3>Si presionas <span style="color: red;">los links de arriba</span> podrás ver diferentes apartados de mi página web</h3>
+                    </div>
+                    <div>
+                        <h4>Dentro de la página web podrás ver:</h4>
+                            <ol>
+                                <li>Información sobre mí</li>
+                                <li>Formas de contactarme</li>
+                            </ol>
+                    </div>
+                    <div>
+                        <nav>
+                            <a href="index.html">Inicio</a>
+                            <a href="Sobre .html">Sobre mí</a>
+                            <a href="Contacto.html">Contacto</a>
+                        </nav>
+                    </div>
+                    `;
+                    }
+                </script>
+                <!--function registrar(event) significa que al recibir esto se activa, event.preventDefault(); hace que no se borre el formulario, const nombre = document.getElementById("nombre").value; se fija en lo que as puesto en nombre, document.getElementById("mensaje").innerHTML = `ahora esto hace que en el parrafo de antes se ponga el texto-->
+                <script>
+                    document.body.style.backgroundColor = "lightpink";
+                </script>
+            </div>
+        </body>
+        <footer>
+            <p>© 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+        </footer>
+    </html>
