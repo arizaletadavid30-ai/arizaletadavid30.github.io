@@ -1,0 +1,111 @@
+
+body {
+    background: #f2f4f8;
+
+}
+
+.cuadrado {
+    width: 450px;
+    height: 690px;
+    margin: auto;
+    border: 2px solid rgb(255, 223, 171);
+    border-radius: 30px;
+    background: rgb(250, 255, 238);
+    overflow: hidden;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.Titulo{
+    text-align: center;
+    background-color: rgb(126, 255, 165);
+    padding: 1px 1px;
+}
+
+.Titulo h2{
+    font-size: 20px;
+}
+
+.foto {
+    width: 140px;
+    height: 140px;
+    margin: auto;
+    margin-top: 5px;
+    border-radius: 50%;
+    border: 5px solid rgb(0, 106, 64);
+}
+
+.foto2{
+    width: 137px;
+    height: 138px;
+    border-radius: 50%;
+    border: 2px solid rgb(2, 242, 146);
+    overflow: hidden;
+
+}
+
+.Información{
+    text-align: justify;
+    margin: 15px;
+}
+
+
+.Infro-mini span {
+    margin-left: 15px;
+    display: inline-block;
+    background: rgb(226, 255, 159);
+    color: #874300;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    border: 1px solid rgb(255, 223, 171);
+}
+
+.Contacto{
+    background-color: rgb(226, 255, 159);
+    margin: 10px;
+    border-radius: 15px;
+    padding: 1px 1px;
+    border: 2px solid rgb(254, 210, 141);
+}
+
+.Contacto strong{
+    color: rgb(136, 111, 70);
+    margin: 5px
+}
+
+.Contacto h3{
+    color: rgb(136, 111, 70);
+    margin: 20px;
+    font-size: 21px;
+}
+
+.final button{
+    display: block;
+    margin: 6px auto;
+    background-color: aquamarine;
+    border-radius: 15px;
+    padding: 5px 5px;
+    color:rgb(136, 111, 70);
+}
+
+.final img{
+    margin: 5px 5px 5px 5px;
+}
+
+.final a{
+    text-decoration: none;
+}
+
+.final{
+    margin-top: 20px;
+    background-color: rgb(229, 238, 206);
+    padding: 10px 1px;
+    height: 200px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.Error{
+    font-size: 40px;
+    color: red;
+}

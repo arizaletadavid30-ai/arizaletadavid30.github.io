@@ -1,78 +1,91 @@
 <!DOCTYPE html>
-    <html lang="es">
-        <head>
-            <title>
-				Mi página web Inicio
-			</title>
-            <meta charset="UTF-8">
-        </head>
-        <body>
-            <style>
-            body {
-                display: flex;
-                justify-content: center;
-                align-items: center;
-                height: 100vh;
-                margin: 0;
-            }
-            .cuadro {
-                background-color: rgb(199, 164, 164);
-                padding: 30px;
-                border-radius: 15px;
-                width: 300px;
-                text-align: center;
-            }
-            </style>
-            <!--body es el cuerpo de la página, display: flex es un sistema para alinear elementos, justify-content: center esto es para que este en horizontal, align-items: center; esto hace que se centre en orizontal, height: 500vh dice la altura, margin: 0; es el que quita el margen por defecto del navegador-->
-            <!-- background-color: white dice el color del cuadrado, padding: 30px deja espacio dentro del cuadrado, border-radius: 50px hace que el borde se redondee y por ultimo text-align: center hace que el texto dentro del cuadrado se quede centrado-->
-            <!--div class=cuadrado hace que el cuadrado se cree cogiendo todo lo seleccionado-->
-            <div class="cuadro">
-                <form onsubmit="registrar(event)">
-                    <label>Nombre:</label><br>
-                    <input type="text" id="nombre" required><br><br>
-                    <label>Contraseña:</label><br>
-                    <input type="password" id="password" required><br><br>
-                    <input type="submit" value="Registrarse">
-                </form>
-                <!--form es crear un formulario, onsubmit="registrar(event) significa que al enviar el formulario se va a ejecutar la función de JavaScript llamada registrar, y que esa función recibirá como parámetro el evento de envío (event)-->
-                <!--label es un texto descriptivo, br es un tipo de intro, el  <input type="text" id="nombre" required> dice como va ha ser el texto que ponemos, id es para que la web sepa que es y required significa que es obligatorio-->
-                <!--value dice que texto pone en el-->
-                <p id="mensaje"></p>
-                <!-- Esto esta para dejar un espacio donde luego aparecera texto-->
-                <script>
-                    function registrar(event) {
-                    event.preventDefault();
-                    const nombre = document.getElementById("nombre").value;
-                    document.getElementById("mensaje").innerHTML = `
-                    ¡Hola ${nombre}! Te has registrado exitosamente
-                    <div>
-                        <h2>Te voy a enseñar mi página web</h2>
-                        <h3>Si presionas <span style="color: red;">los links de arriba</span> podrás ver diferentes apartados de mi página web</h3>
-                    </div>
-                    <div>
-                        <h4>Dentro de la página web podrás ver:</h4>
-                            <ol>
-                                <li>Información sobre mí</li>
-                                <li>Formas de contactarme</li>
-                            </ol>
-                    </div>
-                    <div>
-                        <nav>
-                            <a href="index.html">Inicio</a>
-                            <a href="Sobre .html">Sobre mí</a>
-                            <a href="Contacto.html">Contacto</a>
-                        </nav>
-                    </div>
-                    `;
-                    }
-                </script>
-                <!--function registrar(event) significa que al recibir esto se activa, event.preventDefault(); hace que no se borre el formulario, const nombre = document.getElementById("nombre").value; se fija en lo que as puesto en nombre, document.getElementById("mensaje").innerHTML = `ahora esto hace que en el parrafo de antes se ponga el texto-->
-                <script>
-                    document.body.style.backgroundColor = "lightpink";
-                </script>
-            </div>
-        </body>
-        <footer>
-            <p>© 2025 Mi Sitio Web. Todos los derechos reservados.</p>
-        </footer>
-    </html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8">
+		<title> Mi tarjeta de presentación </title>
+		<link rel="stylesheet" href="style.css">
+
+	</head>
+	<body>
+		<div class="cuadrado">
+			<div class="Titulo">
+				<div class="foto">
+					<div class="foto2">
+						<img src="data:image/jpeg;base64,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">
+					</div>
+				</div>
+				<h1>
+					David Arizaleta
+				</h1>
+				<h2>
+					Esudiante de cuatrovientos
+				</h2>
+			</div>
+			<div class="Información">
+				<p>
+					Me gusta mucho el baloncesto y disfruto jugar a videojuegos en mi tiempo libre. También me gusta pasar tiempo con mis amigos, compartir momentos divertidos y desconectar de la rutina diaria.
+				</p>
+			</div>
+			<div class="Infro-mini">
+				<p>
+					<span>
+						Jugar Videojuegos
+					</span>
+					<span>
+						Baloncesto
+					</span>
+					<span>
+						Estar con los amigos
+					</span>
+				</p>
+				<!--span sirve para separar partes dentro del texto-->
+			</div>
+			<div class="Contacto">
+				<h3>
+					Contacto
+				</h3>
+				<ul>
+					<li>
+						<strong>
+							Email:
+						</strong> 
+						Mitarjeta@gmail.com
+					</li>
+					<li>
+						<strong>
+							Telefono:
+						</strong>
+						111 11 11 11
+					</li>
+					<li>
+						<strong>
+							Ciudad:
+						</strong>
+						Pamplona
+					</li>
+				</ul>
+			</div>
+			<div class="final">
+				<a href="Error.html">
+					<button>
+						Ver perfil
+					</button>
+				</a>
+				<a href="https://www.whatsapp.com/?lang=es">
+					<img src="https://cdn-icons-png.flaticon.com/256/1384/1384007.png" width="20" height="20">
+				</a>
+				<a href="https://www.instagram.com/davidarizaleta/">
+					<img src="https://cdn-icons-png.flaticon.com/512/1419/1419647.png" width="20" height="20">
+				</a>
+				<a href="https://x.com/?lang=es">
+					<img src="https://img.freepik.com/vector-premium/logotipo-aplicacion-x_1097161-39.jpg" width="20" height="20">
+				</a>
+				<h4>
+					Actividad CSS · Modelo de caja
+				</h4>
+			</div>
+		</div>
+		<footer>
+		</footer>
+	</body>
+</html>
